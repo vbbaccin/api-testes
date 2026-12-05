@@ -1,6 +1,34 @@
 @api_teste_HostAddress = http://localhost:5216
+@todoItemId = 1
 
-GET {{api_teste_HostAddress}}/weatherforecast/
+### Listar itens
+GET {{api_teste_HostAddress}}/TodoItems
 Accept: application/json
 
-###
+### Buscar item por ID
+GET {{api_teste_HostAddress}}/TodoItems/{{todoItemId}}
+Accept: application/json
+
+### Criar item
+POST {{api_teste_HostAddress}}/TodoItems
+Content-Type: application/json
+
+{
+  "name": "Comprar leite",
+  "isComplete": false,
+  "secret": null
+}
+
+### Atualizar item
+PUT {{api_teste_HostAddress}}/TodoItems/{{todoItemId}}
+Content-Type: application/json
+
+{
+  "id": {{todoItemId}},
+  "name": "Comprar leite",
+  "isComplete": true,
+  "secret": null
+}
+
+### Remover item
+DELETE {{api_teste_HostAddress}}/TodoItems/{{todoItemId}}
