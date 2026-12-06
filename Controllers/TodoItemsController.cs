@@ -100,6 +100,13 @@ namespace api_teste.Controllers
             return NoContent();
         }
 
+        // GET: Version
+        [HttpGet]
+        public async Task<ActionResult<string>> GetVersion()
+        {
+            return DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+        }
+
         private bool TodoItemExists(long id)
         {
             return _context.TodoItems.Any(e => e.Id == id);
