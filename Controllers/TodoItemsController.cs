@@ -101,7 +101,7 @@ namespace api_teste.Controllers
         }
 
         // GET: Version
-        [HttpGet]
+        [HttpGet("version")]
         public ActionResult<string> GetVersion()
         {
             return DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
