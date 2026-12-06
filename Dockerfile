@@ -10,6 +10,6 @@ RUN dotnet publish "api-teste.csproj" -c Release -o /app/publish /p:UseAppHost=f
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
 WORKDIR /app
 COPY --from=build /app/publish .
-ENV ASPNETCORE_HTTP_PORTS=8080
-EXPOSE 8080
+ENV ASPNETCORE_HTTP_PORTS=8082
+EXPOSE 8082
 ENTRYPOINT ["dotnet", "api-teste.dll"]
