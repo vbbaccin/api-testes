@@ -102,7 +102,7 @@ namespace api_teste.Controllers
 
         // GET: Version
         [HttpGet]
-        public async Task<ActionResult<string>> GetVersion()
+        public ActionResult<string> GetVersion()
         {
             return DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
         }
