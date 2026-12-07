@@ -5,6 +5,13 @@ API REST construída com ASP.NET Core e .NET 10 para criar, consultar, atualizar
 ## Requisitos
 
 - .NET SDK 10
+- Visual Studio 2026 com a carga de trabalho **ASP.NET e desenvolvimento Web**
+
+## Abrir no Visual Studio 2026
+
+Abra `api-teste.sln` na raiz do repositório. O projeto já usa o formato SDK do ASP.NET Core e não depende de arquivos específicos do VS Code. No Visual Studio, restaure os pacotes NuGet, selecione o perfil `https` ou `http` e inicie com **F5** (ou **Ctrl+F5** sem depuração). A API será iniciada nas URLs configuradas em `Properties/launchSettings.json`.
+
+O perfil `https` pode pedir que você confie no certificado de desenvolvimento HTTPS. Se necessário, execute `dotnet dev-certs https --trust` em um terminal.
 
 ## Executar localmente
 
@@ -75,4 +82,4 @@ A API ficará disponível em `http://localhost:8080`. O container usa o ambiente
 
 ## Testes manuais
 
-O arquivo [`api-teste.http`](api-teste.http) contém exemplos de requisições para os endpoints. Ele pode ser executado por uma extensão de cliente HTTP do VS Code; ajuste o `id` de exemplo para um item existente.
+O arquivo [`api-teste.http`](api-teste.http) contém exemplos de requisições para os endpoints. Abra-o no editor de arquivos HTTP do Visual Studio ou use uma extensão de cliente HTTP no VS Code; ajuste o `id` de exemplo para um item existente.
