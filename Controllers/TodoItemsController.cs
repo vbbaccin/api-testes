@@ -107,6 +107,13 @@ namespace api_teste.Controllers
             return DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
         }
 
+                // GET: Version
+        [HttpGet("HealthCheck")]
+        public ActionResult<string> GetHealthCheck()
+        {
+            return "sim, estou vivo!";
+        }
+
         private bool TodoItemExists(long id)
         {
             return _context.TodoItems.Any(e => e.Id == id);
